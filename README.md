@@ -61,4 +61,17 @@ void-site/
 
 ---
 
+## Deploy to Netlify
+
+1. Push this repository to GitHub.
+2. In Netlify, choose **Add new site** → **Import an existing project**.
+3. Select the repository and keep the defaults:
+   - **Build command:** *(leave empty)*
+   - **Publish directory:** `.`
+4. Deploy.
+
+`netlify.toml` is included so Netlify serves the project root as a static site.
+
+---
+
 *VOID / VOL.I / 2026 · END OF TRANSMISSION ◆*
