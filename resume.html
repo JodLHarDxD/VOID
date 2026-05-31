@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Hriddhish Ranjan Sarkar – Resume</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      font-size: 14px;
+      color: #1a1a1a;
+      background: #f4f4f4;
+      padding: 30px 20px;
+    }
+
+    .page {
+      max-width: 800px;
+      margin: 0 auto;
+      background: #fff;
+      padding: 48px 52px;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    }
+
+    /* HEADER */
+    .header { border-bottom: 2px solid #1a1a1a; padding-bottom: 16px; margin-bottom: 20px; }
+    .header h1 { font-size: 26px; letter-spacing: 0.5px; font-weight: 700; }
+    .header .role { font-size: 13px; color: #555; margin-top: 3px; letter-spacing: 0.3px; }
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 10px;
+      font-size: 12.5px;
+      color: #333;
+    }
+    .contact-row a { color: #0066cc; text-decoration: none; }
+    .contact-row a:hover { text-decoration: underline; }
+
+    /* SECTIONS */
+    section { margin-bottom: 22px; }
+    section h2 {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 1.2px;
+      color: #444;
+      border-bottom: 1px solid #ddd;
+      padding-bottom: 4px;
+      margin-bottom: 12px;
+    }
+
+    /* SUMMARY */
+    .summary p { line-height: 1.65; color: #333; }
+
+    /* SKILLS */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: 140px 1fr;
+      gap: 6px 12px;
+    }
+    .skills-grid .label { font-weight: 600; color: #222; font-size: 13px; }
+    .skills-grid .value { color: #444; font-size: 13px; }
+
+    /* EXPERIENCE / PROJECTS */
+    .entry { margin-bottom: 16px; }
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+    }
+    .entry-title { font-weight: 700; font-size: 14px; }
+    .entry-sub { font-size: 12.5px; color: #555; margin-top: 1px; }
+    .entry-date { font-size: 12px; color: #666; white-space: nowrap; }
+    .entry ul {
+      margin-top: 6px;
+      padding-left: 18px;
+      color: #333;
+      line-height: 1.6;
+    }
+    .entry ul li { margin-bottom: 3px; font-size: 13px; }
+
+    /* EDUCATION */
+    .edu-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+    }
+    .edu-row .degree { font-weight: 700; font-size: 14px; }
+    .edu-row .year { font-size: 12px; color: #666; }
+    .edu-inst { font-size: 12.5px; color: #555; margin-top: 2px; }
+
+    @media print {
+      body { background: #fff; padding: 0; }
+      .page { box-shadow: none; padding: 30px 36px; }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <h1>Hriddhish Ranjan Sarkar</h1>
+    <div class="role">AI Systems Engineer &amp; LLM Evaluation Specialist</div>
+    <div class="contact-row">
+      <span>jodl.hrs03@gmail.com</span>
+      <span>India (Remote-Ready)</span>
+      <a href="https://github.com/JodLHarDxD" target="_blank">github.com/JodLHarDxD</a>
+      <a href="https://www.linkedin.com/in/hriddhish-ranjan-sarkar" target="_blank">linkedin.com/in/hriddhish-ranjan-sarkar</a>
+    </div>
+  </div>
+
+  <!-- SUMMARY -->
+  <section class="summary">
+    <h2>Summary</h2>
+    <p>
+      AI-focused engineer with hands-on experience building and evaluating intelligent systems — from multi-AI orchestration CLIs to semantic-emotional speech engines and autonomous trading systems. Comfortable working across the full AI stack: data pipelines, model fine-tuning, evaluation metrics, and production deployment. Proven ability to assess model outputs for quality, coherence, and alignment with task objectives.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+  <section>
+    <h2>Skills</h2>
+    <div class="skills-grid">
+      <span class="label">AI / ML</span>
+      <span class="value">PyTorch, TensorFlow, Keras, scikit-learn, OpenCV, faster-whisper, librosa</span>
+
+      <span class="label">LLM &amp; NLP</span>
+      <span class="value">Prompt engineering, multi-model orchestration, output evaluation, semantic analysis</span>
+
+      <span class="label">Languages</span>
+      <span class="value">Python, TypeScript, JavaScript, Java, C++, C, Kotlin</span>
+
+      <span class="label">Backend</span>
+      <span class="value">FastAPI, Flask, Django, Node.js</span>
+
+      <span class="label">Frontend</span>
+      <span class="value">React, Next.js, Vue, TailwindCSS</span>
+
+      <span class="label">Databases</span>
+      <span class="value">PostgreSQL, MongoDB, MySQL, SQLite, Supabase, Firebase</span>
+
+      <span class="label">Cloud &amp; DevOps</span>
+      <span class="value">AWS, Google Cloud, Docker, GitHub Actions, Vercel</span>
+
+      <span class="label">Other</span>
+      <span class="value">FFmpeg, Web3.js, Three.js, WebGL, Twilio, Figma</span>
+    </div>
+  </section>
+
+  <!-- PROJECTS (used as experience) -->
+  <section>
+    <h2>Projects &amp; Experience</h2>
+
+    <div class="entry">
+      <div class="entry-header">
+        <div>
+          <div class="entry-title">Ai-cowork — Multi-AI Orchestration Platform</div>
+          <div class="entry-sub">TypeScript · Personal Project</div>
+        </div>
+        <span class="entry-date">2024 – Present</span>
+      </div>
+      <ul>
+        <li>Built a multi-AI orchestration CLI that coordinates multiple LLM agents to collaborate on tasks.</li>
+        <li>Designed component library for AI-driven workflows and evaluated model outputs for quality and consistency.</li>
+        <li>Developed evaluation pipelines to compare responses across different model configurations.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <div>
+          <div class="entry-title">VoxDub — Semantic-Emotional Dubbing Engine</div>
+          <div class="entry-sub">Python · AI / Speech · Personal Project</div>
+        </div>
+        <span class="entry-date">2024 – Present</span>
+      </div>
+      <ul>
+        <li>Engineered an acoustic-as-master dubbing pipeline (JP→EN) using faster-whisper, librosa, and parselmouth.</li>
+        <li>Applied semantic analysis to preserve emotional intent across language boundaries.</li>
+        <li>Evaluated model-generated speech for naturalness, accuracy, and emotional alignment — core LLM evaluation skills.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <div>
+          <div class="entry-title">TreadX — Autonomous Day Trading System</div>
+          <div class="entry-sub">Python · ML / Finance · Personal Project</div>
+        </div>
+        <span class="entry-date">2023 – 2024</span>
+      </div>
+      <ul>
+        <li>Built a momentum-based trading system achieving a 3.33 profit factor in backtesting.</li>
+        <li>Implemented machine learning models for signal detection and output evaluation against historical benchmarks.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <div>
+          <div class="entry-title">CHESSMAXER — Full Chess Engine</div>
+          <div class="entry-sub">C++ / Python · AI · Personal Project</div>
+        </div>
+        <span class="entry-date">2023</span>
+      </div>
+      <ul>
+        <li>Designed and built a complete chess engine from scratch, including move generation and AI decision logic.</li>
+        <li>Evaluated move quality using heuristic and minimax-based scoring frameworks.</li>
+      </ul>
+    </div>
+
+    <div class="entry">
+      <div class="entry-header">
+        <div>
+          <div class="entry-title">create-studio — Next-Gen Creative Platform</div>
+          <div class="entry-sub">React · Next.js · TypeScript · Personal Project</div>
+        </div>
+        <span class="entry-date">2024 – Present</span>
+      </div>
+      <ul>
+        <li>Building a full-stack creative studio platform integrating AI-generated content with real-time collaboration.</li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section>
+    <h2>Education</h2>
+    <div class="entry">
+      <div class="edu-row">
+        <span class="degree">Bachelor of Technology — Computer Science</span>
+        <span class="year">Present</span>
+      </div>
+      <div class="edu-inst">India</div>
+    </div>
+  </section>
+
+  <!-- LINKS -->
+  <section>
+    <h2>Portfolio &amp; Links</h2>
+    <div class="skills-grid">
+      <span class="label">GitHub</span>
+      <a href="https://github.com/JodLHarDxD" style="color:#0066cc; font-size:13px;">github.com/JodLHarDxD</a>
+
+      <span class="label">LinkedIn</span>
+      <a href="https://www.linkedin.com/in/hriddhish-ranjan-sarkar" style="color:#0066cc; font-size:13px;">linkedin.com/in/hriddhish-ranjan-sarkar</a>
+
+      <span class="label">YouTube</span>
+      <a href="https://youtube.com/@JodLHrs" style="color:#0066cc; font-size:13px;">youtube.com/@JodLHrs</a>
+
+      <span class="label">Twitter / X</span>
+      <a href="https://twitter.com/har_ddy" style="color:#0066cc; font-size:13px;">@har_ddy</a>
+    </div>
+  </section>
+
+</div>
+</body>
+</html>
